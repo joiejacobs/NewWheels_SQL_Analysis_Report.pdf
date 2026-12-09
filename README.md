@@ -28,3 +28,7 @@ Use SQLite to answer leadership's business questions, then turn the results into
 
 ## Skills & Tools
 MySQL · Data Aggregation · Window Functions · Subqueries · SQL Joins · Built-in Functions · Data Manipulation Language (DML) · Data Filtering
+
+## How to Run
+1. Import `data/new_wheels_dumpfile.sql` into MySQL 8 (for example, with MySQL Workbench: Server > Data Import).
+2. Open `queries.sql` and run the queries against the `vehdb` database.
