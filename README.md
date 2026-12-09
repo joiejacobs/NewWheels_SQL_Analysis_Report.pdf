@@ -31,4 +31,4 @@ MySQL · Data Aggregation · Window Functions · Subqueries · SQL Joins · Buil
 
 ## How to Run
 1. Import `data/new_wheels_dumpfile.sql` into MySQL 8 (for example, with MySQL Workbench: Server > Data Import).
-2. Open `queries.sql` and run the queries against the `vehdb` database.
+2. Open `new_wheels_dumpfile.sql` and run the queries against the `vehdb` database.
